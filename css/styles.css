@@ -1,0 +1,87 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: radial-gradient(circle, #0b0c10 0%, #1f2833 100%);
+    color: #c5c6c7;
+    margin: 0;
+    padding: 0;
+}
+
+header, footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #0b0c10;
+    border-bottom: 3px solid #45a29e;
+}
+
+#main-title {
+    color: #66fcf1;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.intro {
+    font-style: italic;
+    color: #c5c6c7;
+}
+
+/* Section Title */
+.section-title {
+    text-align: center;
+    color: #45a29e;
+    margin: 30px 0 10px;
+}
+
+/* Table Styling */
+#planet-table {
+    width: 90%;
+    margin: 0 auto 40px;
+    border-collapse: collapse;
+    background-color: #1f2833;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+#planet-table th, #planet-table td {
+    padding: 12px 15px;
+    border: 1px solid #45a29e;
+    text-align: center;
+}
+
+#planet-table th {
+    background-color: #0b0c10;
+    color: #66fcf1;
+    font-weight: bold;
+}
+
+.planet-row:hover {
+    background-color: #45a29e;
+    color: #0b0c10;
+    transition: 0.3s ease;
+}
+
+/* Planet Image Styling */
+.planet-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 2px solid #66fcf1;
+}
+
+/* Individual Planet Accent Colors */
+.earth td:first-child { color: #4fc3f7; }
+.mars td:first-child { color: #ef5350; }
+.saturn td:first-child { color: #fdd835; }
+.neptune td:first-child { color: #42a5f5; }
+
+/* Footer */
+.footer-text {
+    color: #c5c6c7;
+    font-size: 0.9rem;
+}
+
+.footer-text a {
+    color: #66fcf1;
+    text-decoration: none;
+}
+.footer-text a:hover {
+    text-decoration: underline;
+}
