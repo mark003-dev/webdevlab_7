@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solar System Planet Data</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header>
+        <h1 id="main-title">Exploring the Planets</h1>
+        <p class="intro">A quick look at four fascinating worlds in our Solar System: <em>Earth, Mars, Saturn,</em> and <em>Neptune</em>.</p>
+    </header>
+
+    <section id="planet-section">
+        <h2 class="section-title">Planetary Comparison Table</h2>
+
+        <table id="planet-table">
+            <thead>
+                <tr>
+                    <th>Planet</th>
+                    <th>Image</th>
+                    <th>Mass (×10²⁴ kg)</th>
+                    <th>Diameter (km)</th>
+                    <th>Distance from Sun (million km)</th>
+                    <th>Length of Year (Earth days)</th>
+                    <th>Moons</th>
+                    <th>Surface Temperature (°C)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr class="planet-row earth">
+                    <td>Earth</td>
+                    <td><img src="images/earth.png" alt="Earth" class="planet-img"></td>
+                    <td>5.97</td>
+                    <td>12,742</td>
+                    <td>149.6</td>
+                    <td>365.24</td>
+                    <td>1</td>
+                    <td>≈15</td>
+                </tr>
+                <tr class="planet-row mars">
+                    <td>Mars</td>
+                    <td><img src="images/mars.png" alt="Mars" class="planet-img"></td>
+                    <td>0.642</td>
+                    <td>6,779</td>
+                    <td>227.9</td>
+                    <td>687</td>
+                    <td>2</td>
+                    <td>≈−65</td>
+                </tr>
+                <tr class="planet-row saturn">
+                    <td>Saturn</td>
+                    <td><img src="images/saturn.png" alt="Saturn" class="planet-img"></td>
+                    <td>568</td>
+                    <td>116,460</td>
+                    <td>1,434</td>
+                    <td>10,759</td>
+                    <td>145</td>
+                    <td>≈−140</td>
+                </tr>
+                <tr class="planet-row neptune">
+                    <td>Neptune</td>
+                    <td><img src="images/neptune.png" alt="Neptune" class="planet-img"></td>
+                    <td>102</td>
+                    <td>49,244</td>
+                    <td>4,495</td>
+                    <td>60,190</td>
+                    <td>14</td>
+                    <td>≈−200</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <footer>
+        <p class="footer-text">Data source: <a href="https://science.nasa.gov/solar-system/planets/" target="_blank">NASA Planetary Science</a></p>
+    </footer>
+
+</body>
+</html>
